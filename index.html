@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <link rel="icon" type="image/png" href="favicon.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZARVI | Clothing for every day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flash">
+  <span>Flash Sale: Extra 20% OFF! Ends in</span>
+  <div class="timer" aria-live="off"><b id="h">02</b>:<b id="m">15</b>:<b id="s">42</b></div>
+</div>
+
+<header>
+  <div class="bar">
+    <a href="#" class="logo">ZAR<b>VI</b></a>
+    <nav>
+      <a href="#shop" data-go="men">Men</a>
+      <a href="#shop" data-go="women">Women</a>
+      <a href="#shop" data-go="accessories">Accessories</a>
+    </nav>
+    <label class="search">
+      <input id="q" type="search" placeholder="Search for products..." aria-label="Search products">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    </label>
+    <button class="icon" aria-label="Shopping cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+      <span class="count" id="cart">0</span>
+    </button>
+    <button class="icon" aria-label="Account">
+      <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7z"/></svg>
+    </button>
+    <a href="#" class="login">Login</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="inner">
+    <h1>New Drop</h1>
+    <h2>Style for Every Day</h2>
+    <p>FOR YOUR NEXT LOOK</p>
+    <div class="rule"></div>
+    <a href="#shop" class="btn">Shop now</a>
+  </div>
+  <img class="figure" src="https://i.pinimg.com/736x/08/59/e1/0859e1ffc0d56e2410acf5fcbfd4c3bf.jpg" alt="Model wearing ZARVI">
+</div>
+
+<main class="box">
+  <div class="cats">
+    <button class="cat" data-go="men"><div class="circ"><img src="images/men.jpg" alt="Men"></div><span>Men</span></button>
+    <button class="cat" data-go="women"><div class="circ"><img src="images/women.jpg" alt="Women"></div><span>Women</span></button>
+    <button class="cat" data-go="accessories"><div class="circ"><img src="images/accessories.jpg" alt="Accessories"></div><span>Accessories</span></button>
+  </div>
+
+  <div class="shop" id="shop">
+    <aside class="filters" aria-label="Filters">
+      <h3>Filters</h3>
+      <h4>Category</h4>
+      <label><input type="checkbox" name="cat" value="men"> Men</label>
+      <label><input type="checkbox" name="cat" value="women"> Women</label>
+      <label><input type="checkbox" name="cat" value="accessories"> Accessories</label>
+      <h4>Price</h4>
+      <label><input type="checkbox" name="price" value="u1"> Under ₹1,000</label>
+      <label><input type="checkbox" name="price" value="m"> ₹1,000 - ₹2,000</label>
+      <label><input type="checkbox" name="price" value="h"> ₹2,000+</label>
+      <h4>Color</h4>
+      <label><input type="checkbox" name="col" value="black"> Black</label>
+      <label><input type="checkbox" name="col" value="white"> White</label>
+      <label><input type="checkbox" name="col" value="blue"> Blue</label>
+      <button class="clear" id="clear">Clear filters</button>
+    </aside>
+    <section>
+      <div class="shophead"><h2 id="title">All products</h2><span id="num"></span></div>
+      <div class="grid" id="grid"></div>
+    </section>
+  </div>
+
+  <section class="reviews">
+    <h2>What our customers say</h2>
+    <div class="rgrid">
+      <div class="rev"><div class="av">AS</div><b>Aanya S.</b><p>"Absolutely love the quality and fast shipping! My new favorite store."</p></div>
+      <div class="rev"><div class="av">RM</div><b>Rohan M.</b><p>"Great selection and amazing deals. The flash sale was a steal!"</p></div>
+      <div class="rev"><div class="av">MK</div><b>Meera K.</b><p>"Customer service was super helpful. Will definitely shop again."</p></div>
+    </div>
+  </section>
+
+  <section class="news">
+    <h2>Stay in the loop!</h2>
+    <p>Sign up for exclusive offers, new arrivals, and more.</p>
+    <form id="sub">
+      <input type="email" required placeholder="Your email address" aria-label="Email address">
+      <button type="submit">Subscribe</button>
+    </form>
+    <div id="thanks" role="status"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="box fgrid">
+    <div><h4>Account</h4><ul><li><a href="#">Login</a></li><li><a href="#">Register</a></li><li><a href="#">Order History</a></li><li><a href="#">Wishlist</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="#">Contact Us</a></li><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li><li><a href="#">FAQs</a></li></ul></div>
+    <div><h4>Policies</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Cookie Policy</a></li></ul></div>
+    <div><h4>Follow Us</h4><div class="soc"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="X">x</a><a href="#" aria-label="YouTube">yt</a></div></div>
+    <div class="copy">© 2026 ZARVI. All rights reserved.</div>
+  </div>
+</footer>
+
+<a href="#" class="wa" aria-label="Chat on WhatsApp">💬</a>
+
+
+<script>
+
+const PRODUCTS = [
+  {n:"Oversized Denim Jacket", cat:"men",         price:2499, col:"blue", img:"images/denim.jpg"},
+  {n:"Graphic Tee",            cat:"men",         price:999,  col:"white", img:"images/tee.jpg"},
+  {n:"Relaxed Cargo Pants",    cat:"men",         price:1899, col:"black", img:"images/cargo.jpg"},
+  {n:"Knit Crew Sweater",      cat:"men",         price:1599, col:"white", img:"images/knitted.jpg"},
+  {n:"Floral Midi Dress",      cat:"women",       price:2199, col:"blue", img:"images/dress.jpg"},
+  {n:"Cropped Ribbed Top",     cat:"women",       price:899,  col:"black", img:"images/top.jpg"},
+  {n:"High-Rise Wide Jeans",   cat:"women",       price:2299, col:"blue",  img:"images/jeans.jpg"},
+  {n:"Faux Leather Jacket",    cat:"women",       price:3299, col:"black", img:"images/leather.jpg"},
+  {n:"Mini Shoulder Bag",      cat:"accessories", price:1499, col:"black",  img:"images/bag.jpg"},
+  {n:"Baseball Cap",           cat:"accessories", price:699,  col:"white",  img:"images/cap.jpg"},
+  {n:"Retro Sunglasses",       cat:"accessories", price:899,  col:"black", img:"images/glasses.jpg"},
+  {n:"Classic Strap Watch",    cat:"accessories", price:1999, col:"blue",  img:"images/watch.jpg"}
+];
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const bucket = p => p < 1000 ? "u1" : p < 2000 ? "m" : "h";
+const checked = name => $$('input[name="'+name+'"]:checked').map(i => i.value);
+let cartCount = 0;
+
+function render(){
+  const cats = checked("cat"), prices = checked("price"), cols = checked("col");
+  const q = $("#q").value.trim().toLowerCase();
+  const list = PRODUCTS.filter(p =>
+    (!cats.length   || cats.includes(p.cat)) &&
+    (!prices.length || prices.includes(bucket(p.price))) &&
+    (!cols.length   || cols.includes(p.col)) &&
+    (!q || p.n.toLowerCase().includes(q)));
+  $("#grid").innerHTML = list.length ? list.map(p =>
+    '<article class="item"><div class="pic">' + (p.img ? '<img src="'+p.img+'" alt="'+p.n+'">' : p.e) + '</div>' +
+    '<h4>'+p.n+'</h4><div class="price">₹'+p.price.toLocaleString("en-IN")+'</div>' +
+    '<button class="add">Add to Cart</button></article>'
+  ).join("") : '<p class="none">No products match. Try clearing a filter.</p>';
+  $("#num").textContent = list.length + " items";
+  $("#title").textContent = cats.length === 1 ? cats[0] : "All products";
+}
+
+$$(".filters input").forEach(i => i.addEventListener("change", render));
+$("#q").addEventListener("input", render);
+$("#clear").addEventListener("click", () => { $$(".filters input").forEach(i => i.checked = false); $("#q").value = ""; render(); });
+
+$$("[data-go]").forEach(el => el.addEventListener("click", e => {
+  e.preventDefault();
+  $$('input[name="cat"]').forEach(i => i.checked = i.value === el.dataset.go);
+  render();
+  $("#shop").scrollIntoView({behavior:"smooth"});
+}));
+
+$("#grid").addEventListener("click", e => {
+  const b = e.target.closest(".add"); if(!b) return;
+  $("#cart").textContent = ++cartCount;
+  b.textContent = "Added ✓";
+  setTimeout(() => b.textContent = "Add to Cart", 1200);
+});
+
+$("#sub").addEventListener("submit", e => {
+  e.preventDefault();
+  $("#thanks").textContent = "Thanks for subscribing!";
+  e.target.reset();
+});
+
+let left = 2*3600 + 15*60 + 42;
+const pad = n => String(n).padStart(2, "0");
+function tick(){
+  if(left < 0) left = 2*3600 + 15*60 + 42;
+  $("#h").textContent = pad(Math.floor(left/3600));
+  $("#m").textContent = pad(Math.floor(left%3600/60));
+  $("#s").textContent = pad(left%60);
+  left--;
+}
+tick(); setInterval(tick, 1000);
+
+render();
+</script>
+</body>
+</html>
